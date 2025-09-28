@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Formulaire d'inscription</title>
+    <style>
+        body{background:#0f1724;color:#e6eef8;font-family:sans-serif;display:flex;justify-content:center;align-items:center;min-height:100vh;margin:0}
+        form{background:#1e293b;padding:20px;border-radius:12px;width:320px}
+        h1{text-align:center;margin-bottom:20px;font-size:20px}
+        label{display:block;margin-top:12px;font-size:14px}
+        input,textarea{width:100%;padding:8px;margin-top:4px;border-radius:8px;border:none;background:#334155;color:#fff}
+        button{margin-top:18px;width:100%;padding:10px;background:#8b5cf6;border:none;border-radius:8px;color:white;font-weight:bold;cursor:pointer}
+        button:hover{background:#7c3aed}
+    </style>
+</head>
+<body>
+
+<form action="https://formspree.io/f/mpwyqgyw" method="POST">
+    <h1>Formulaire d'inscription</h1>
+
+    <label>Prénom
+        <input type="text" name="Prénom" required>
+    </label>
+
+    <label>Nom
+        <input type="text" name="Nom" required>
+    </label>
+
+    <label>Téléphone
+        <input type="tel" name="Téléphone">
+    </label>
+
+    <label>Âge
+        <input type="number" name="Âge">
+    </label>
+
+    <label>Votre lycée
+        <input type="text" name="Votre lycée">
+    </label>
+
+    <label>Pourquoi voulez-vous nous rejoindre ?
+        <textarea name="Pourquoi rejoindre"></textarea>
+    </label>
+
+    <button type="submit">Envoyer</button>
+</form>
+
+</body>
+</html>
